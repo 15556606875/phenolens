@@ -3,7 +3,8 @@
 > 受 NCBI PhenoTagger 启发的轻量医疗文本表型抽取与 HPO 归一化工作台。  
 > 零运行时依赖、离线本体、本地分析，打开浏览器即可使用。
 
-**在线使用（GitHub Pages，纯浏览器内运行）**：<https://15556606875.github.io/phenolens/>
+**在线使用（GitHub Pages，纯浏览器内运行）**：<https://15556606875.github.io/phenolens/>  
+**源码仓库**：<https://github.com/15556606875/phenolens>
 
 ![PhenoLens 抽取工作台](<docs/preview-workbench.png>)
 
