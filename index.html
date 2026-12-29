@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PhenoLens 表型镜：受 NCBI PhenoTagger 启发的轻量医疗文本表型抽取与 HPO 归一化工作台。">
+  <meta name="theme-color" content="#0f2b25">
+  <title>PhenoLens · 表型抽取与 HPO 归一化工作台</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <button class="brand" id="brandHome" type="button" data-view="workbench" aria-label="返回 PhenoLens 工作台">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" role="img">
+            <rect width="40" height="40" rx="12" fill="#e9693d"/>
+            <path d="M12.5 11.5H9.5v6M27.5 11.5h3v6M12.5 28.5H9.5v-6M27.5 28.5h3v-6" fill="none" stroke="#fff5e7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19.2" cy="19" r="4.6" fill="none" stroke="#102c26" stroke-width="2.1"/>
+            <path d="m22.7 22.4 5 5" fill="none" stroke="#102c26" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>PhenoLens</strong>
+          <small>表型镜 · 临床文本工作台</small>
+        </span>
+      </button>
+
+      <div class="nav-group">
+        <p class="side-label">Workspace</p>
+        <nav class="nav" aria-label="主导航">
+          <button class="nav-btn is-active" type="button" data-view="workbench" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg>
+            <span>抽取工作台</span>
+            <span class="nav-dot" aria-hidden="true"></span>
+          </button>
+          <button class="nav-btn" type="button" data-view="ontology">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8M8 11h6"/></svg>
+            <span>本体浏览器</span>
+            <span class="nav-count">17k</span>
+          </button>
+          <button class="nav-btn" type="button" data-view="about">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
+            <span>方法与来源</span>
+          </button>
+        </nav>
+      </div>
+
+      <section class="sidebar-recent" aria-labelledby="recentTitle">
+        <div class="side-heading">
+          <p class="side-label" id="recentTitle">最近解析</p>
+          <button class="side-link" id="clearHistoryBtn" type="button">清空</button>
+        </div>
+        <div class="recent-list" id="recentList"></div>
+      </section>
+
+      <div class="sidebar-foot">
+        <div class="privacy-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.6 2.9 8.2 7 10 4.1-1.8 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <div>
+            <strong id="privacyTitle">文本不写入数据库</strong>
+            <span id="privacyText">引擎在浏览器或本地服务内运行，不保存数据库；最近记录仅保存在此浏览器。</span>
+          </div>
+        </div>
+        <p class="side-credit">Inspired by NCBI PhenoTagger<br>Research prototype · v1.0</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <div class="breadcrumb">
+            <span class="breadcrumb-root">PhenoLens</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+            <span id="currentCrumb">抽取工作台</span>
+          </div>
+          <div class="topbar-right">
+            <span class="topbar-pill topbar-pill--status"><i class="live-dot"></i><span id="engineStatusText">引擎载入中</span></span>
+            <span class="topbar-pill topbar-pill--ghost">HPO 2023-10-09</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- 01 / 工作台 -->
+      <section class="view is-active" id="view-workbench" data-view-panel="workbench">
+        <div class="view-inner">
+          <header class="hero workbench-hero">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="eyebrow-mark"></span>CLINICAL LANGUAGE LAB <span class="eyebrow-slash">/</span> 01</p>
+              <h1>把病历里的表型，读成<span class="accent-word">标准术语<svg viewBox="0 0 128 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 8.5C31 1.5 70 12 125 4.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></span>。</h1>
+              <p class="hero-lede">从自由文本中识别表型，理解否定与不确定语气，再映射到人类表型本体（HPO）。</p>
+            </div>
+            <div class="hero-aside">
+              <p class="hero-note">不调用云端模型。用官方 HPO 词典与可解释的语境规则，在本机完成从文本到标准表型的映射。</p>
+              <div class="hero-metrics">
+                <div><strong id="heroZhCount">17,213</strong><span>中文表型条目</span></div>
+                <div><strong id="heroCoreCount">146</strong><span>核心临床词条</span></div>
+                <div><strong>0</strong><span>外部 API 调用</span></div>
+              </div>
+            </div>
+          </header>
+
+          <div class="workspace">
+            <section class="panel input-panel" aria-labelledby="inputTitle">
+              <div class="panel-head">
+                <div>
+                  <p class="panel-kicker">INPUT <span>/</span> 01</p>
+                  <h2 class="panel-title" id="inputTitle">临床文本</h2>
+                </div>
+              </div>
+
+              <div class="samples" role="group" aria-label="选择示例文本">
+                <span class="samples-label">试试</span>
+                <button class="sample-chip is-active" type="button" data-sample="pediatric">儿科呼吸</button>
+                <button class="sample-chip" type="button" data-sample="neurology">神经门诊</button>
+                <button class="sample-chip" type="button" data-sample="english">English</button>
+              </div>
+
+              <div class="textarea-shell">
+                <textarea id="clinicalText" aria-label="待分析的临床文本" spellcheck="false" autocomplete="off" maxlength="20000" placeholder="在此粘贴中文或英文病历、门诊记录、病例摘要……"></textarea>
+                <span class="textarea-corner" aria-hidden="true">TEXT / PLAIN</span>
+              </div>
+
+              <div class="input-meta">
+                <span><strong id="charCount">0</strong> / 20,000 字符</span>
+                <div class="input-tools">
+                  <button class="text-btn" id="uploadBtn" type="button">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0 4 4m-4-4-4 4M5 20h14"/></svg>
+                    上传 .txt
+                  </button>
+                  <span class="meta-sep" aria-hidden="true"></span>
+                  <button class="text-btn" id="clearBtn" type="button">清空</button>
+                </div>
+              </div>
+
+              <div class="input-actions">
+                <button class="btn btn-primary" id="analyzeBtn" type="button">
+                  <span class="btn-main"><span class="btn-spinner" id="analyzeSpinner" hidden aria-hidden="true"></span><span id="analyzeBtnLabel">开始解析</span></span>
+                  <span class="btn-hint">Ctrl ↵</span>
+                </button>
+                <button class="btn btn-outline btn-square" id="resetBtn" type="button" aria-label="恢复当前示例" title="恢复当前示例">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                </button>
+              </div>
+
+              <div class="context-strip" aria-label="支持的语境状态">
+                <span class="context-title">语境判定</span>
+                <span class="context-item"><i class="dot dot--present"></i>阳性</span>
+                <span class="context-item"><i class="dot dot--absent"></i>阴性</span>
+                <span class="context-item"><i class="dot dot--uncertain"></i>不确定</span>
+                <span class="context-item"><i class="dot dot--historical"></i>既往 / 家族史</span>
+              </div>
+              <p class="input-footnote">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                支持中文与英文；自动优先匹配最长术语，避免重复拆分。
+              </p>
+            </section>
+
+            <section class="panel result-panel" id="resultPanel" aria-labelledby="resultTitle">
+              <div class="panel-head result-head">
+                <div>
+                  <p class="panel-kicker">OUTPUT <span>/</span> 02</p>
+                  <h2 class="panel-title" id="resultTitle">表型与归一化 <span class="count-pill" id="resultCount" hidden>0</span></h2>
+                </div>
+                <div class="result-actions">
+                  <button class="icon-btn" id="copyBtn" type="button" disabled title="复制 JSON 结果">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                    <span>复制</span>
+                  </button>
+                  <div class="menu-wrap">
+                    <button class="icon-btn" id="exportBtn" type="button" disabled aria-haspopup="menu" aria-expanded="false">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+                      <span>导出</span>
+                      <svg class="icon-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="menu" id="exportMenu" role="menu" hidden>
+                      <button type="button" role="menuitem" data-export="json"><span>JSON</span><small>完整实体与证据</small></button>
+                      <button type="button" role="menuitem" data-export="csv"><span>CSV</span><small>适合表格分析</small></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="summary-grid" id="summaryGrid" aria-label="语境判定统计"></div>
+
+              <div class="result-tabbar">
+                <div class="view-tabs" role="tablist" aria-label="结果视图">
+                  <button class="view-tab is-active" id="tabEntities" type="button" role="tab" aria-selected="true" aria-controls="resultBody" data-result-tab="entities">实体视图</button>
+                  <button class="view-tab" id="tabJson" type="button" role="tab" aria-selected="false" aria-controls="resultBody" data-result-tab="json">JSON 输出</button>
+                </div>
+                <div class="result-stamp" id="resultStamp"><i></i><span>等待首次解析</span></div>
+              </div>
+
+              <div class="result-body" id="resultBody" role="tabpanel" aria-live="polite">
+                <div class="result-placeholder">
+                  <div class="placeholder-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <h3>正在载入 HPO 本体…</h3>
+                  <p>首次打开需要读取 17k 条 HPO 术语与核心词典。</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <footer class="page-foot">
+            <p><strong>研究原型</strong> · 仅用于信息抽取与方法展示，不构成诊断或治疗建议；所有结果需由专业人员复核。</p>
+            <button class="foot-link" type="button" data-view="about">了解方法与边界 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></button>
+          </footer>
+        </div>
+      </section>
+
+      <!-- 02 / 本体浏览器 -->
+      <section class="view" id="view-ontology" data-view-panel="ontology">
+        <div class="view-inner">
+          <header class="hero hero--compact">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="eyebrow-mark"></span>ONTOLOGY EXPLORER <span class="eyebrow-slash">/</span> 02</p>
+              <h1>让每个表型，都<span class="accent-word accent-word--teal">有迹可循<svg viewBox="0 0 128 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 8.5C31 1.5 70 12 125 4.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></span>。</h1>
+              <p class="hero-lede">检索全量 HPO 表型本体，或输入口语化描述、拼写变体，查看按相似度排序的归一化候选。</p>
+            </div>
+            <div class="hero-aside hero-aside--small">
+              <p class="hero-note">标准中文名来自 HPO 官方翻译；临床常用别名与核心释义仅用于辅助检索和抽取。</p>
+              <div class="hero-metrics hero-metrics--two">
+                <div><strong id="ontoTermCount">17,271</strong><span>表型条目</span></div>
+                <div><strong id="ontoZhCount">17,213</strong><span>含中文标签</span></div>
+              </div>
+            </div>
+          </header>
+
+          <section class="ontology-search-card" aria-label="检索 HPO 本体">
+            <form class="ontology-searchbar" id="ontologySearchForm" role="search">
+              <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+              <label class="sr-only" for="ontologySearchInput">输入表型名称、口语描述或 HPO 编号</label>
+              <input id="ontologySearchInput" type="search" placeholder="输入中文、英文或 HPO 编号，如：白细胞偏高 / dyspnea / HP:0002094" autocomplete="off" spellcheck="false" maxlength="120">
+              <button class="search-clear" id="ontologySearchClear" type="button" aria-label="清空检索" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+              </button>
+              <button class="btn btn-primary search-submit" type="submit">检索</button>
+            </form>
+            <div class="quick-searches" aria-label="示例检索">
+              <span class="quick-label">试试</span>
+              <button type="button" class="quick-chip" data-quick-search="白细胞偏高">白细胞偏高</button>
+              <button type="button" class="quick-chip" data-quick-search="shortness of breath">shortness of breath</button>
+              <button type="button" class="quick-chip" data-quick-search="白细包增多">白细包增多 <small>拼写近似</small></button>
+              <button type="button" class="quick-chip" data-quick-search="HP:0002094">HP:0002094</button>
+            </div>
+          </section>
+
+          <div class="ontology-layout">
+            <section class="panel ontology-results-panel" aria-labelledby="ontoResultsTitle">
+              <div class="panel-head">
+                <div>
+                  <p class="panel-kicker">RESULTS <span>/</span> 候选</p>
+                  <h2 class="panel-title" id="ontoResultsTitle">术语列表</h2>
+                </div>
+                <span class="result-count-note" id="ontologyResultCount"></span>
+              </div>
+              <div class="ontology-results" id="ontologyResults">
+                <div class="onto-loading">正在加载本体索引…</div>
+              </div>
+            </section>
+
+            <section class="panel ontology-detail-panel" id="ontologyDetail" aria-live="polite">
+              <div class="onto-detail-placeholder">
+                <p class="panel-kicker">TERM DETAIL <span>/</span> 术语详情</p>
+                <h2>正在准备本体速览…</h2>
+                <p>稍候即可查看分类分布、核心词条与归一化结果。</p>
+              </div>
+            </section>
+          </div>
+
+          <footer class="page-foot">
+            <p><strong>数据说明</strong> · 中文标签为 HPO 官方翻译；候选分数是字面/别名相似度，不等同于临床概率。</p>
+            <button class="foot-link" type="button" data-view="about">查看数据来源 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></button>
+          </footer>
+        </div>
+      </section>
+
+      <!-- 03 / 方法与来源 -->
+      <section class="view" id="view-about" data-view-panel="about">
+        <div class="view-inner">
+          <header class="hero hero--compact">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="eyebrow-mark"></span>ABOUT THE PROTOTYPE <span class="eyebrow-slash">/</span> 03</p>
+              <h1>轻量，不等于<span class="accent-word">简陋<svg viewBox="0 0 80 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 8.5C19 2 45 12 77 4.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></span>。</h1>
+              <p class="hero-lede">PhenoLens 是一个受 PhenoTagger 启发的独立研究原型：保留本体驱动与语境识别，把运行成本压缩到一台普通电脑和一条 Node.js 命令。</p>
+            </div>
+            <div class="hero-aside hero-aside--small">
+              <p class="hero-note">它不是官方 PhenoTagger，也不是重新打包的深度学习模型；它是为浏览器交互与轻量部署重新设计的“词典 + 规则”实现。</p>
+              <div class="about-source-badge">
+                <span>原始研究</span>
+                <strong>Bioinformatics · 2021</strong>
+                <small>Luo et al. · DOI: 10.1093/bioinformatics/btab019</small>
+              </div>
+            </div>
+          </header>
+
+          <div class="about-grid">
+            <div class="about-main">
+              <section class="about-section">
+                <div class="section-heading">
+                  <span class="section-index">01</span>
+                  <div><p class="panel-kicker">ORIGIN</p><h2>从 PhenoTagger 借来的三个想法</h2></div>
+                </div>
+                <div class="idea-grid">
+                  <article class="idea-card">
+                    <span class="idea-icon idea-icon--green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7a3 3 0 0 1 3 3v12a3 3 0 0 0-3-3H4V5ZM20 5h-4a3 3 0 0 0-3 3v12a3 3 0 0 1 3-3h4V5Z"/></svg></span>
+                    <h3>本体就是词典</h3>
+                    <p>PhenoTagger 证明，不需要大规模人工标注，也能用 HPO 的术语与同义词构建识别词典，覆盖细粒度表型。</p>
+                  </article>
+                  <article class="idea-card">
+                    <span class="idea-icon idea-icon--orange"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/><path d="m20.2 18.2 2 2"/></svg></span>
+                    <h3>最长匹配，再做归一</h3>
+                    <p>先找到文本中的标准概念，再把同一表型的口语表达、大小写、标点和英文同义词收敛到同一个 HPO 编号。</p>
+                  </article>
+                  <article class="idea-card">
+                    <span class="idea-icon idea-icon--violet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 5 2 8 5 11 3-3 5-6 5-11"/></svg></span>
+                    <h3>否定不是表型</h3>
+                    <p>PhenoTagger 集成 NegBio 识别否定；本原型进一步把语境分为阳性、阴性、不确定与既往/家族史，避免把“否认抽搐”当作现症。</p>
+                  </article>
+                </div>
+              </section>
+
+              <section class="about-section">
+                <div class="section-heading">
+                  <span class="section-index">02</span>
+                  <div><p class="panel-kicker">PIPELINE</p><h2>一次解析，四步完成</h2></div>
+                </div>
+                <div class="pipeline">
+                  <article class="pipe-step">
+                    <span class="pipe-num">01</span>
+                    <div><h3>断句与文本规范化</h3><p>统一大小写、全角英数和常见连字符；保留字符到原文的精确偏移，长文本按句切分。</p></div>
+                    <span class="pipe-tag">TEXT</span>
+                  </article>
+                  <article class="pipe-step">
+                    <span class="pipe-num">02</span>
+                    <div><h3>Trie 最长匹配</h3><p>在 146 条核心临床词条及别名构成的词典上匹配中英文表层形式，同跨度按来源优先级归一。</p></div>
+                    <span class="pipe-tag">LEXICON</span>
+                  </article>
+                  <article class="pipe-step">
+                    <span class="pipe-num">03</span>
+                    <div><h3>语境与作用域</h3><p>识别“否认 / 无 / 未见”“疑似 / 不除外”“既往 / 家族史”等线索，用标点、并列与转折限定作用范围。</p></div>
+                    <span class="pipe-tag">CONTEXT</span>
+                  </article>
+                  <article class="pipe-step">
+                    <span class="pipe-num">04</span>
+                    <div><h3>HPO 归一化与导出</h3><p>输出 HPO 编号、标准中英文名、释义与证据句；可复制 JSON，或下载 JSON / CSV 供进一步分析。</p></div>
+                    <span class="pipe-tag">OUTPUT</span>
+                  </article>
+                </div>
+              </section>
+
+              <section class="about-section">
+                <div class="section-heading">
+                  <span class="section-index">03</span>
+                  <div><p class="panel-kicker">BOUNDARIES</p><h2>它擅长什么，不做什么</h2></div>
+                </div>
+                <div class="boundary-grid">
+                  <div class="boundary-card boundary-card--yes">
+                    <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>适合</h3>
+                    <ul>
+                      <li>中文 / 英文临床病例的快速表型初筛</li>
+                      <li>把口语化、缩写或常见变体归到 HPO 标准术语</li>
+                      <li>展示否定、不确定、既往与家族史的证据链</li>
+                      <li>离线、低资源环境下的教学演示与二次开发</li>
+                    </ul>
+                  </div>
+                  <div class="boundary-card boundary-card--no">
+                    <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>边界</h3>
+                    <ul>
+                      <li>不是官方 PhenoTagger，不复现 Bioformer/PubMedBERT 的召回率</li>
+                      <li>只抽取人工校订的 146 条核心表型，未登录词会漏召回</li>
+                      <li>不做疾病诊断、急诊分诊或治疗建议</li>
+                      <li>英文缩写仅在词表显式覆盖时识别，不自动学习新缩写</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <aside class="about-aside">
+              <section class="source-card">
+                <p class="panel-kicker">SOURCES</p>
+                <h2>方法与数据来源</h2>
+                <ul class="source-list">
+                  <li>
+                    <span>01</span>
+                    <div><strong>PhenoTagger</strong><a href="https://github.com/ncbi-nlp/PhenoTagger" target="_blank" rel="noopener noreferrer">ncbi-nlp/PhenoTagger <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/></svg></a><small>MIT License · 词典 + 深度学习 + NegBio 否定检测</small></div>
+                  </li>
+                  <li>
+                    <span>02</span>
+                    <div><strong>论文</strong><a href="https://doi.org/10.1093/bioinformatics/btab019" target="_blank" rel="noopener noreferrer">Bioinformatics 37(13), 1884–1890 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/></svg></a><small>Luo et al., 2021 · PhenoTagger</small></div>
+                  </li>
+                  <li>
+                    <span>03</span>
+                    <div><strong>Human Phenotype Ontology</strong><a href="https://hpo.jax.org/" target="_blank" rel="noopener noreferrer">hpo.jax.org <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/></svg></a><small>本体版本 2023-10-09 · 18,049 条活跃术语，取表型子树 17,271 条</small></div>
+                  </li>
+                  <li>
+                    <span>04</span>
+                    <div><strong>HPO 中文翻译</strong><a href="https://github.com/obophenotype/hpo-translations" target="_blank" rel="noopener noreferrer">obophenotype/hpo-translations <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/></svg></a><small>官方 OFFICIAL 标签 · 17,213 条表型含中文名</small></div>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="disclaimer-card">
+                <span class="disclaimer-icon" aria-hidden="true">!</span>
+                <p class="panel-kicker">IMPORTANT</p>
+                <h2>研究与演示用途</h2>
+                <p>本工具不构成医疗建议、诊断或治疗方案。模型能力、词表覆盖和语境规则均有限，请勿将自动化输出直接用于临床决策。</p>
+                <button class="about-cta" type="button" data-view="workbench">返回工作台 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></button>
+              </section>
+
+              <section class="tech-card">
+                <p class="panel-kicker">UNDER THE HOOD</p>
+                <h3>零运行时依赖</h3>
+                <div class="tech-tags"><span>Node.js ≥ 20</span><span>原生 HTTP</span><span>Vanilla JS</span><span>本地 JSON 本体</span></div>
+                <p>本地运行只需一条 <code>npm start</code>；公网静态版直接在浏览器内执行同一引擎，无需 TensorFlow、模型权重或第三方前端框架。</p>
+              </section>
+            </aside>
+          </div>
+
+          <footer class="page-foot">
+            <p><strong>数据与许可</strong> · HPO 内容遵循 HPO 许可；PhenoTagger 代码采用 MIT 许可。PhenoLens 与其作者、NCBI 无隶属关系。</p>
+            <button class="foot-link" type="button" data-view="workbench">开始解析 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></button>
+          </footer>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <input id="fileInput" type="file" accept=".txt,.md,text/plain,text/markdown" hidden>
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+  <script src="./config.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

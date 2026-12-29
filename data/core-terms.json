@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "HP:0001945",
+    "zh": "发热",
+    "category": "全身症状",
+    "gloss": "体温升高超出正常范围。",
+    "aliasesZh": ["发热", "高热", "发烧", "体温升高"],
+    "aliasesEn": ["fever", "pyrexia", "high fever", "feverish"]
+  },
+  {
+    "id": "HP:0011134",
+    "zh": "低热",
+    "category": "全身症状",
+    "gloss": "体温轻度升高，通常不超过 38.5℃。",
+    "aliasesZh": ["低热", "低烧", "低度发热"],
+    "aliasesEn": ["low-grade fever", "mild fever", "low grade fever"]
+  },
+  {
+    "id": "HP:0001954",
+    "zh": "反复发热",
+    "category": "全身症状",
+    "gloss": "周期性或反复发作的发热。",
+    "aliasesZh": ["反复发热", "反复高热", "阵发性发热", "间歇性发热"],
+    "aliasesEn": ["recurrent fever", "recurrent fevers", "intermittent fever", "episodic fever"]
+  },
+  {
+    "id": "HP:0025143",
+    "zh": "寒战",
+    "category": "全身症状",
+    "gloss": "突发的寒冷感，常伴不自主发抖。",
+    "aliasesZh": ["寒战", "寒栗", "畏寒", "发冷", "打寒战"],
+    "aliasesEn": ["chills", "shivering", "chill"]
+  },
+  {
+    "id": "HP:0030166",
+    "zh": "盗汗",
+    "category": "全身症状",
+    "gloss": "夜间睡眠中不自主出汗，醒后汗止。",
+    "aliasesZh": ["盗汗", "夜间盗汗"],
+    "aliasesEn": ["night sweats", "night sweating"]
+  },
+  {
+    "id": "HP:0012378",
+    "zh": "疲乏",
+    "category": "全身症状",
+    "gloss": "持续或反复感到精力不足、容易疲惫。",
+    "aliasesZh": ["疲乏", "乏力", "疲劳", "没力气", "浑身无力", "疲倦"],
+    "aliasesEn": ["fatigue", "tiredness", "exhaustion", "feeling tired"]
+  },
+  {
+    "id": "HP:0033834",
+    "zh": "全身乏力不适",
+    "category": "全身症状",
+    "gloss": "全身不舒服、精神欠佳的主观感受。",
+    "aliasesZh": ["全身乏力不适", "全身不适", "乏力不适"],
+    "aliasesEn": ["malaise", "general malaise", "feeling unwell"]
+  },
+  {
+    "id": "HP:0001824",
+    "zh": "体重减轻",
+    "category": "全身症状",
+    "gloss": "体重较基线出现非预期下降。",
+    "aliasesZh": ["体重减轻", "体重下降", "体重降低", "消瘦"],
+    "aliasesEn": ["weight loss", "loss of weight", "losing weight"]
+  },
+  {
+    "id": "HP:0004396",
+    "zh": "食欲不振",
+    "category": "全身症状",
+    "gloss": "进食欲望下降，食量减少。",
+    "aliasesZh": ["食欲不振", "食欲减退", "食欲下降", "食欲差", "纳差", "胃口差", "不思饮食"],
+    "aliasesEn": ["poor appetite", "decreased appetite", "loss of appetite", "reduced appetite", "no appetite"]
+  },
+  {
+    "id": "HP:0001944",
+    "zh": "脱水",
+    "category": "全身症状",
+    "gloss": "体内水分不足，可伴皮肤弹性差、眼窝凹陷等表现。",
+    "aliasesZh": ["脱水", "水分不足"],
+    "aliasesEn": ["dehydration"]
+  },
+  {
+    "id": "HP:0000980",
+    "zh": "苍白",
+    "category": "全身症状",
+    "gloss": "皮肤或黏膜颜色较正常变浅，常提示贫血或灌注不足。",
+    "aliasesZh": ["苍白", "面色苍白", "皮肤苍白", "脸色苍白", "贫血貌"],
+    "aliasesEn": ["pallor", "paleness", "pale skin", "pale appearance"]
+  },
+  {
+    "id": "HP:0012735",
+    "zh": "咳嗽",
+    "category": "呼吸系统",
+    "gloss": "突然、可听见的呼气动作，常由气道受刺激引起。",
+    "aliasesZh": ["咳嗽", "干咳"],
+    "aliasesEn": ["cough", "coughing"]
+  },
+  {
+    "id": "HP:0031245",
+    "zh": "咳痰",
+    "category": "呼吸系统",
+    "gloss": "伴痰液排出的咳嗽。",
+    "aliasesZh": ["咳痰", "有痰", "痰多", "咳嗽有痰", "咳黄痰"],
+    "aliasesEn": ["productive cough", "wet cough", "cough with sputum", "cough with mucus production"]
+  },
+  {
+    "id": "HP:0030828",
+    "zh": "喘息",
+    "category": "呼吸系统",
+    "gloss": "呼吸时出现高调、吹哨样声音，常提示气道狭窄。",
+    "aliasesZh": ["喘息", "哮鸣音", "哮鸣", "肺部哮鸣音"],
+    "aliasesEn": ["wheezing", "wheeze", "wheezing sound"]
+  },
+  {
+    "id": "HP:0030830",
+    "zh": "湿啰音",
+    "category": "呼吸系统",
+    "gloss": "吸气时气体通过气道分泌物形成的不连续爆裂音。",
+    "aliasesZh": ["湿啰音", "湿性啰音", "肺啰音", "肺部啰音", "湿罗音", "细湿啰音", "爆裂音"],
+    "aliasesEn": ["crackles", "rales", "crepitations", "pulmonary crackles"]
+  },
+  {
+    "id": "HP:0010307",
+    "zh": "喘鸣",
+    "category": "呼吸系统",
+    "gloss": "吸气时出现的高调呼吸音，常提示上气道梗阻。",
+    "aliasesZh": ["喘鸣", "喉喘鸣", "吸气性喘鸣"],
+    "aliasesEn": ["stridor", "inspiratory stridor"]
+  },
+  {
+    "id": "HP:0002094",
+    "zh": "呼吸困难",
+    "category": "呼吸系统",
+    "gloss": "感到呼吸费力、气不够用。",
+    "aliasesZh": ["呼吸困难", "气促", "气短", "呼吸费力", "憋气", "喘不上气"],
+    "aliasesEn": ["dyspnea", "dyspnoea", "shortness of breath", "breathing difficulty", "difficulty breathing", "trouble breathing"]
+  },
+  {
+    "id": "HP:0002789",
+    "zh": "呼吸急促",
+    "category": "呼吸系统",
+    "gloss": "呼吸频率较同龄正常范围增快。",
+    "aliasesZh": ["呼吸急促", "呼吸过速", "呼吸增快", "气急"],
+    "aliasesEn": ["tachypnea", "tachypnoea", "rapid breathing", "increased respiratory rate", "fast breathing"]
+  },
+  {
+    "id": "HP:0002098",
+    "zh": "呼吸窘迫",
+    "category": "呼吸系统",
+    "gloss": "呼吸困难伴明显呼吸做功增加的临床状态。",
+    "aliasesZh": ["呼吸窘迫"],
+    "aliasesEn": ["respiratory distress", "labored breathing", "laboured breathing", "breathing difficulties"]
+  },
+  {
+    "id": "HP:0002104",
+    "zh": "呼吸暂停",
+    "category": "呼吸系统",
+    "gloss": "呼吸气流和胸腹呼吸运动暂时停止。",
+    "aliasesZh": ["呼吸暂停", "呼吸停止"],
+    "aliasesEn": ["apnea", "apnoea", "apneic episodes"]
+  },
+  {
+    "id": "HP:0002105",
+    "zh": "咯血",
+    "category": "呼吸系统",
+    "gloss": "咳嗽时咯出血液或血性痰。",
+    "aliasesZh": ["咯血", "咳血", "痰中带血"],
+    "aliasesEn": ["hemoptysis", "haemoptysis", "coughing up blood"]
+  },
+  {
+    "id": "HP:0100749",
+    "zh": "胸痛",
+    "category": "呼吸系统",
+    "gloss": "胸部出现疼痛或不适。",
+    "aliasesZh": ["胸痛", "胸口痛", "胸部疼痛"],
+    "aliasesEn": ["chest pain", "chest discomfort", "thoracic pain"]
+  },
+  {
+    "id": "HP:0012764",
+    "zh": "端坐呼吸",
+    "category": "呼吸系统",
+    "gloss": "平卧时呼吸困难，坐起或站立后缓解。",
+    "aliasesZh": ["端坐呼吸", "端坐式呼吸", "不能平卧"],
+    "aliasesEn": ["orthopnea", "orthopnoea"]
+  },
+  {
+    "id": "HP:0012418",
+    "zh": "低氧血症",
+    "category": "呼吸系统",
+    "gloss": "动脉血氧分压或血氧饱和度低于正常。",
+    "aliasesZh": ["低氧血症", "血氧低", "血氧下降", "血氧饱和度下降", "血氧饱和度降低"],
+    "aliasesEn": ["hypoxemia", "hypoxaemia", "low oxygen saturation"]
+  },
+  {
+    "id": "HP:0002878",
+    "zh": "呼吸衰竭",
+    "category": "呼吸系统",
+    "gloss": "肺通气或换气功能严重障碍，导致低氧或二氧化碳潴留。",
+    "aliasesZh": ["呼吸衰竭", "呼衰"],
+    "aliasesEn": ["respiratory failure"]
+  },
+  {
+    "id": "HP:0000961",
+    "zh": "发绀",
+    "category": "呼吸系统",
+    "gloss": "皮肤或黏膜因缺氧呈青紫色。",
+    "aliasesZh": ["发绀", "紫绀", "青紫", "口周发青"],
+    "aliasesEn": ["cyanosis", "bluish skin", "blue discoloration of skin"]
+  },
+  {
+    "id": "HP:0034030",
+    "zh": "口唇发绀",
+    "category": "呼吸系统",
+    "gloss": "口唇黏膜呈青紫色，常见于低氧血症。",
+    "aliasesZh": ["口唇发绀", "嘴唇发绀", "口唇青紫", "口周发绀", "唇发绀", "口周青紫"],
+    "aliasesEn": ["lip cyanosis", "cyanotic lips", "bluish lips", "perioral cyanosis", "labial cyanosis"]
+  },
+  {
+    "id": "HP:0001217",
+    "zh": "杵状指",
+    "category": "呼吸系统",
+    "gloss": "指（趾）末端软组织增生、膨大，甲床角改变。",
+    "aliasesZh": ["杵状指", "杵状趾", "杵状指趾"],
+    "aliasesEn": ["clubbing", "digital clubbing", "clubbed fingers", "clubbing of fingers"]
+  },
+  {
+    "id": "HP:0001649",
+    "zh": "心动过速",
+    "category": "心血管系统",
+    "gloss": "静息心率超过同龄正常范围。",
+    "aliasesZh": ["心动过速", "心率快", "心率增快", "心跳快"],
+    "aliasesEn": ["tachycardia", "fast heart rate", "rapid heart rate", "increased heart rate"]
+  },
+  {
+    "id": "HP:0001662",
+    "zh": "心动过缓",
+    "category": "心血管系统",
+    "gloss": "静息心率低于同龄正常范围。",
+    "aliasesZh": ["心动过缓", "心率慢", "心率减慢", "心跳慢"],
+    "aliasesEn": ["bradycardia", "slow heart rate", "slow heartbeats"]
+  },
+  {
+    "id": "HP:0001962",
+    "zh": "心悸",
+    "category": "心血管系统",
+    "gloss": "自觉心跳加快、加重或节律不齐。",
+    "aliasesZh": ["心悸", "心慌", "心跳不适"],
+    "aliasesEn": ["palpitations", "heart palpitations", "heart pounding"]
+  },
+  {
+    "id": "HP:0000822",
+    "zh": "高血压",
+    "category": "心血管系统",
+    "gloss": "体循环动脉血压持续升高。",
+    "aliasesZh": ["高血压", "血压高", "血压升高", "血压偏高", "血压增高"],
+    "aliasesEn": ["hypertension", "high blood pressure", "elevated blood pressure", "raised blood pressure"]
+  },
+  {
+    "id": "HP:0002615",
+    "zh": "低血压",
+    "category": "心血管系统",
+    "gloss": "体循环动脉血压低于正常。",
+    "aliasesZh": ["低血压", "血压低", "血压偏低", "血压降低", "血压下降"],
+    "aliasesEn": ["hypotension", "low blood pressure", "low bp"]
+  },
+  {
+    "id": "HP:0030148",
+    "zh": "心脏杂音",
+    "category": "心血管系统",
+    "gloss": "心音之外听到的异常心脏声音。",
+    "aliasesZh": ["心脏杂音", "心杂音", "心脏收缩期杂音", "心脏舒张期杂音"],
+    "aliasesEn": ["heart murmur", "cardiac murmur", "murmur", "heart murmurs"]
+  },
+  {
+    "id": "HP:0011675",
+    "zh": "心律失常",
+    "category": "心血管系统",
+    "gloss": "心脏节律或频率异常。",
+    "aliasesZh": ["心律失常", "心律不齐", "心律紊乱"],
+    "aliasesEn": ["arrhythmia", "arrhythmias", "cardiac arrhythmia", "irregular heartbeat", "dysrhythmia"]
+  },
+  {
+    "id": "HP:0012398",
+    "zh": "下肢水肿",
+    "category": "心血管系统",
+    "gloss": "肢体软组织间质液体积聚，常见于下肢。",
+    "aliasesZh": ["下肢水肿", "双下肢水肿", "周围性水肿", "踝部水肿", "下肢浮肿", "脚肿"],
+    "aliasesEn": ["peripheral edema", "peripheral oedema", "leg edema", "leg swelling", "ankle swelling", "swollen ankles"]
+  },
+  {
+    "id": "HP:0000969",
+    "zh": "水肿",
+    "category": "心血管系统",
+    "gloss": "皮下或体腔内异常液体积聚。",
+    "aliasesZh": ["水肿", "浮肿", "液体潴留"],
+    "aliasesEn": ["edema", "oedema", "fluid retention", "dropsy"]
+  },
+  {
+    "id": "HP:0031273",
+    "zh": "休克",
+    "category": "心血管系统",
+    "gloss": "有效循环灌注严重不足的危急状态。",
+    "aliasesZh": ["休克"],
+    "aliasesEn": ["shock"]
+  },
+  {
+    "id": "HP:0031352",
+    "zh": "胸闷",
+    "category": "心血管系统",
+    "gloss": "胸部出现压迫、发紧或不适感。",
+    "aliasesZh": ["胸闷", "胸口闷", "胸部压迫感"],
+    "aliasesEn": ["chest tightness", "tightness in chest"]
+  },
+  {
+    "id": "HP:0002018",
+    "zh": "恶心",
+    "category": "消化系统",
+    "gloss": "即将呕吐的不适感。",
+    "aliasesZh": ["恶心", "反胃", "想吐"],
+    "aliasesEn": ["nausea"]
+  },
+  {
+    "id": "HP:0002013",
+    "zh": "呕吐",
+    "category": "消化系统",
+    "gloss": "胃内容物经口不自主排出。",
+    "aliasesZh": ["呕吐", "吐奶", "喷射性呕吐"],
+    "aliasesEn": ["vomiting", "emesis", "throwing up"]
+  },
+  {
+    "id": "HP:0002014",
+    "zh": "腹泻",
+    "category": "消化系统",
+    "gloss": "排便次数增多，粪便稀薄或呈水样。",
+    "aliasesZh": ["腹泻", "拉肚子", "稀便", "水样便", "大便稀"],
+    "aliasesEn": ["diarrhea", "diarrhoea", "loose stools", "watery stools", "watery diarrhea"]
+  },
+  {
+    "id": "HP:0002019",
+    "zh": "便秘",
+    "category": "消化系统",
+    "gloss": "排便次数减少、粪便干硬或排便困难。",
+    "aliasesZh": ["便秘", "排便困难", "大便干结"],
+    "aliasesEn": ["constipation"]
+  },
+  {
+    "id": "HP:0002027",
+    "zh": "腹痛",
+    "category": "消化系统",
+    "gloss": "腹部出现疼痛或不适。",
+    "aliasesZh": ["腹痛", "肚子痛", "腹部疼痛", "肚子疼"],
+    "aliasesEn": ["abdominal pain", "belly pain", "stomach ache", "stomach pain"]
+  },
+  {
+    "id": "HP:0003270",
+    "zh": "腹胀",
+    "category": "消化系统",
+    "gloss": "自觉腹部胀满或体检见腹部膨隆。",
+    "aliasesZh": ["腹胀", "肚子胀", "腹部膨隆"],
+    "aliasesEn": ["abdominal distention", "abdominal distension", "bloating", "bloated abdomen"]
+  },
+  {
+    "id": "HP:0002249",
+    "zh": "黑便",
+    "category": "消化系统",
+    "gloss": "排出柏油样黑色粪便，常提示上消化道出血。",
+    "aliasesZh": ["黑便", "柏油样便", "黑大便"],
+    "aliasesEn": ["melena", "melaena", "black stools", "tarry stools"]
+  },
+  {
+    "id": "HP:0002573",
+    "zh": "便血",
+    "category": "消化系统",
+    "gloss": "粪便中带血或排出鲜血便。",
+    "aliasesZh": ["便血", "鲜血便", "大便带血", "血便"],
+    "aliasesEn": ["hematochezia", "haematochezia", "blood in stool", "rectal bleeding", "bloody stools"]
+  },
+  {
+    "id": "HP:0002015",
+    "zh": "吞咽困难",
+    "category": "消化系统",
+    "gloss": "吞咽食物或液体时感到困难或梗阻。",
+    "aliasesZh": ["吞咽困难", "吞咽障碍", "咽下困难"],
+    "aliasesEn": ["dysphagia", "difficulty swallowing", "trouble swallowing"]
+  },
+  {
+    "id": "HP:0001541",
+    "zh": "腹水",
+    "category": "消化系统",
+    "gloss": "腹腔内液体积聚。",
+    "aliasesZh": ["腹水", "腹腔积液"],
+    "aliasesEn": ["ascites", "fluid in abdomen"]
+  },
+  {
+    "id": "HP:0002240",
+    "zh": "肝大",
+    "category": "消化系统",
+    "gloss": "肝脏体积增大。",
+    "aliasesZh": ["肝大", "肝肿大", "肝脏肿大", "肝脏增大"],
+    "aliasesEn": ["hepatomegaly", "enlarged liver", "liver enlargement"]
+  },
+  {
+    "id": "HP:0001744",
+    "zh": "脾大",
+    "category": "消化系统",
+    "gloss": "脾脏体积增大。",
+    "aliasesZh": ["脾大", "脾肿大", "脾脏肿大", "脾脏增大"],
+    "aliasesEn": ["splenomegaly", "enlarged spleen", "spleen enlargement"]
+  },
+  {
+    "id": "HP:0001433",
+    "zh": "肝脾肿大",
+    "category": "消化系统",
+    "gloss": "肝脏和脾脏同时增大。",
+    "aliasesZh": ["肝脾肿大", "肝脾大", "肝脏脾脏肿大"],
+    "aliasesEn": ["hepatosplenomegaly", "enlarged liver and spleen"]
+  },
+  {
+    "id": "HP:0000952",
+    "zh": "黄疸",
+    "category": "消化系统",
+    "gloss": "皮肤、巩膜或黏膜因胆红素升高而发黄。",
+    "aliasesZh": ["黄疸", "皮肤发黄", "巩膜黄染", "眼睛发黄"],
+    "aliasesEn": ["jaundice", "icterus", "yellow skin", "yellowing of skin"]
+  },
+  {
+    "id": "HP:0000790",
+    "zh": "血尿",
+    "category": "泌尿生殖",
+    "gloss": "尿液中红细胞异常增多，可肉眼或镜下发现。",
+    "aliasesZh": ["血尿", "尿血", "尿中带血"],
+    "aliasesEn": ["hematuria", "haematuria", "blood in urine"]
+  },
+  {
+    "id": "HP:0000093",
+    "zh": "蛋白尿",
+    "category": "泌尿生殖",
+    "gloss": "尿液中蛋白质排泄增多。",
+    "aliasesZh": ["蛋白尿", "尿蛋白阳性", "尿蛋白升高", "尿蛋白高"],
+    "aliasesEn": ["proteinuria", "protein in urine", "high urine protein"]
+  },
+  {
+    "id": "HP:0100520",
+    "zh": "少尿",
+    "category": "泌尿生殖",
+    "gloss": "尿量明显减少，成人常低于 300–500 mL/日。",
+    "aliasesZh": ["少尿", "尿量减少", "尿少"],
+    "aliasesEn": ["oliguria", "decreased urine output", "low urine output"]
+  },
+  {
+    "id": "HP:0000103",
+    "zh": "多尿",
+    "category": "泌尿生殖",
+    "gloss": "单位时间内尿液生成增多。",
+    "aliasesZh": ["多尿", "尿量增多", "尿多"],
+    "aliasesEn": ["polyuria", "increased urine output", "excessive urination"]
+  },
+  {
+    "id": "HP:0000017",
+    "zh": "夜尿增多",
+    "category": "泌尿生殖",
+    "gloss": "夜间排尿次数或尿量异常增多。",
+    "aliasesZh": ["夜尿", "夜尿增多", "夜尿症", "夜间多尿"],
+    "aliasesEn": ["nocturia", "nycturia", "frequent nighttime urination"]
+  },
+  {
+    "id": "HP:0100518",
+    "zh": "排尿困难",
+    "category": "泌尿生殖",
+    "gloss": "排尿时疼痛或排尿困难。",
+    "aliasesZh": ["尿痛", "排尿疼痛", "排尿困难", "排尿时疼痛"],
+    "aliasesEn": ["dysuria", "painful urination", "difficult urination"]
+  },
+  {
+    "id": "HP:0000020",
+    "zh": "尿失禁",
+    "category": "泌尿生殖",
+    "gloss": "膀胱控制能力丧失导致不自主排尿。",
+    "aliasesZh": ["尿失禁", "尿裤子", "漏尿"],
+    "aliasesEn": ["urinary incontinence", "incontinence of urine", "loss of bladder control"]
+  },
+  {
+    "id": "HP:0000805",
+    "zh": "遗尿症",
+    "category": "泌尿生殖",
+    "gloss": "已达到控尿年龄仍反复不自主排尿，常发生于夜间。",
+    "aliasesZh": ["遗尿", "遗尿症", "尿床", "夜间遗尿"],
+    "aliasesEn": ["enuresis", "bedwetting", "bed-wetting"]
+  },
+  {
+    "id": "HP:0002919",
+    "zh": "酮尿",
+    "category": "泌尿生殖",
+    "gloss": "尿液中酮体水平升高。",
+    "aliasesZh": ["酮尿", "尿酮体阳性", "尿酮升高"],
+    "aliasesEn": ["ketonuria", "ketone bodies in urine", "acetonuria"]
+  },
+  {
+    "id": "HP:0003076",
+    "zh": "糖尿",
+    "category": "泌尿生殖",
+    "gloss": "尿液中葡萄糖浓度升高。",
+    "aliasesZh": ["糖尿", "尿糖阳性", "尿糖升高"],
+    "aliasesEn": ["glycosuria", "glucosuria", "glucose in urine"]
+  },
+  {
+    "id": "HP:0001903",
+    "zh": "贫血",
+    "category": "血液系统",
+    "gloss": "红细胞容积或血红蛋白浓度低于正常。",
+    "aliasesZh": ["贫血", "血红蛋白低", "血红蛋白降低", "血红蛋白下降", "血红蛋白偏低", "血色素低", "血色素降低"],
+    "aliasesEn": ["anemia", "anaemia", "low hemoglobin", "low haemoglobin", "decreased hemoglobin"]
+  },
+  {
+    "id": "HP:0001974",
+    "zh": "白细胞增多",
+    "category": "血液系统",
+    "gloss": "外周血白细胞计数高于正常范围。",
+    "aliasesZh": ["白细胞增多", "白细胞升高", "白细胞偏高", "白细胞增高", "白细胞高", "血白细胞升高", "白细胞计数升高"],
+    "aliasesEn": ["leukocytosis", "elevated white blood cell count", "high white blood cell count", "increased white blood cell count", "elevated wbc", "high wbc", "increased wbc"]
+  },
+  {
+    "id": "HP:0001882",
+    "zh": "白细胞减少",
+    "category": "血液系统",
+    "gloss": "外周血白细胞计数低于正常范围。",
+    "aliasesZh": ["白细胞减少", "白细胞降低", "白细胞偏低", "白细胞下降", "白细胞低", "血白细胞减少"],
+    "aliasesEn": ["leukopenia", "leucopenia", "low white blood cell count", "decreased white blood cell count", "low wbc", "decreased wbc"]
+  },
+  {
+    "id": "HP:0011897",
+    "zh": "中性粒细胞增多",
+    "category": "血液系统",
+    "gloss": "外周血中性粒细胞数量增多。",
+    "aliasesZh": ["中性粒细胞增多", "中性粒细胞升高", "中性粒细胞偏高", "中性粒细胞增高", "中性粒细胞高", "中性粒增高", "中性粒升高"],
+    "aliasesEn": ["neutrophilia", "elevated neutrophil count", "increased neutrophil count", "high neutrophil count", "increased neutrophils", "elevated neutrophils"]
+  },
+  {
+    "id": "HP:0001875",
+    "zh": "中性粒细胞减少",
+    "category": "血液系统",
+    "gloss": "外周血中性粒细胞数量减少。",
+    "aliasesZh": ["中性粒细胞减少", "中性粒细胞降低", "中性粒细胞偏低", "中性粒细胞低", "中性粒细胞下降"],
+    "aliasesEn": ["neutropenia", "neutropaenia", "low neutrophil count", "decreased neutrophil count", "low neutrophils"]
+  },
+  {
+    "id": "HP:0100827",
+    "zh": "淋巴细胞增多",
+    "category": "血液系统",
+    "gloss": "外周血淋巴细胞数量或比例增高。",
+    "aliasesZh": ["淋巴细胞增多", "淋巴细胞升高", "淋巴细胞偏高", "淋巴细胞增高", "淋巴细胞高"],
+    "aliasesEn": ["lymphocytosis", "elevated lymphocyte count", "increased lymphocyte count", "high lymphocyte count", "increased lymphocytes"]
+  },
+  {
+    "id": "HP:0001873",
+    "zh": "血小板减少",
+    "category": "血液系统",
+    "gloss": "外周血血小板计数低于正常。",
+    "aliasesZh": ["血小板减少", "血小板降低", "血小板偏低", "血小板下降", "血小板低"],
+    "aliasesEn": ["thrombocytopenia", "thrombocytopaenia", "low platelet count", "decreased platelet count", "low platelets", "decreased platelets"]
+  },
+  {
+    "id": "HP:0001894",
+    "zh": "血小板增多",
+    "category": "血液系统",
+    "gloss": "外周血血小板计数高于正常。",
+    "aliasesZh": ["血小板增多", "血小板升高", "血小板偏高", "血小板增高", "血小板高"],
+    "aliasesEn": ["thrombocytosis", "thrombocythemia", "thrombocythaemia", "elevated platelet count", "high platelet count", "increased platelet count", "high platelets"]
+  },
+  {
+    "id": "HP:0011227",
+    "zh": "C反应蛋白升高",
+    "category": "血液系统",
+    "gloss": "血液中 C 反应蛋白水平升高，常提示炎症反应。",
+    "aliasesZh": ["C反应蛋白升高", "C反应蛋白增高", "C反应蛋白偏高", "C-反应蛋白升高", "CRP升高", "CRP增高", "CRP偏高", "超敏C反应蛋白升高", "超敏CRP升高"],
+    "aliasesEn": ["elevated c-reactive protein", "elevated crp", "high crp", "increased c-reactive protein", "increased crp", "raised crp", "elevated c-reactive protein level"]
+  },
+  {
+    "id": "HP:0003565",
+    "zh": "血沉升高",
+    "category": "血液系统",
+    "gloss": "红细胞沉降率增快，常提示炎症等活动性病变。",
+    "aliasesZh": ["血沉升高", "血沉增快", "血沉加快", "血沉偏高", "红细胞沉降率升高", "红细胞沉降率增快", "红细胞沉降速度升高", "ESR升高", "ESR增快"],
+    "aliasesEn": ["elevated erythrocyte sedimentation rate", "elevated esr", "high esr", "increased erythrocyte sedimentation rate", "increased esr", "raised esr"]
+  },
+  {
+    "id": "HP:0002716",
+    "zh": "淋巴结肿大",
+    "category": "血液系统",
+    "gloss": "一个或多个淋巴结体积增大。",
+    "aliasesZh": ["淋巴结肿大", "淋巴结增大", "淋巴结大", "淋巴结肿胀"],
+    "aliasesEn": ["lymphadenopathy", "enlarged lymph nodes", "swollen lymph nodes", "lymph node enlargement"]
+  },
+  {
+    "id": "HP:0002315",
+    "zh": "头痛",
+    "category": "神经系统",
+    "gloss": "头部出现疼痛。",
+    "aliasesZh": ["头痛", "头疼"],
+    "aliasesEn": ["headache", "head pain", "cephalalgia"]
+  },
+  {
+    "id": "HP:0002076",
+    "zh": "偏头痛",
+    "category": "神经系统",
+    "gloss": "反复发作的中重度头痛，常伴恶心、畏光或畏声。",
+    "aliasesZh": ["偏头痛", "偏头疼"],
+    "aliasesEn": ["migraine", "migraine headache", "migraine attack"]
+  },
+  {
+    "id": "HP:0002321",
+    "zh": "眩晕",
+    "category": "神经系统",
+    "gloss": "自觉自身或周围环境旋转、摇晃的异常感觉。",
+    "aliasesZh": ["眩晕", "头晕", "天旋地转", "头晕目眩"],
+    "aliasesEn": ["vertigo", "dizziness", "dizzy spell", "spinning sensation"]
+  },
+  {
+    "id": "HP:0001279",
+    "zh": "晕厥",
+    "category": "神经系统",
+    "gloss": "脑灌注短暂下降导致的一过性意识丧失。",
+    "aliasesZh": ["晕厥", "晕倒", "昏倒", "突然晕倒"],
+    "aliasesEn": ["syncope", "fainting", "faint", "passed out"]
+  },
+  {
+    "id": "HP:0001250",
+    "zh": "癫痫发作",
+    "category": "神经系统",
+    "gloss": "大脑异常放电引起的阵发性神经功能障碍，可表现为抽搐。",
+    "aliasesZh": ["癫痫发作", "抽搐", "惊厥", "抽风", "抽搐发作", "惊厥发作"],
+    "aliasesEn": ["seizure", "seizures", "convulsion", "convulsions", "epileptic seizure", "convulsive episode"]
+  },
+  {
+    "id": "HP:0002373",
+    "zh": "热性惊厥",
+    "category": "神经系统",
+    "gloss": "通常发生于 6 月龄至 5 岁儿童、伴随发热（≥38℃）的惊厥发作。",
+    "aliasesZh": ["热性惊厥", "高热惊厥", "发热惊厥", "热性抽搐"],
+    "aliasesEn": ["febrile seizure", "febrile convulsion", "febrile seizures", "fever induced seizures"]
+  },
+  {
+    "id": "HP:0001251",
+    "zh": "共济失调",
+    "category": "神经系统",
+    "gloss": "随意运动协调障碍，可表现为步态不稳、动作笨拙。",
+    "aliasesZh": ["共济失调", "走路不稳", "步态不稳", "平衡障碍", "动作不协调"],
+    "aliasesEn": ["ataxia", "unsteady gait", "loss of balance", "incoordination", "lack of coordination"]
+  },
+  {
+    "id": "HP:0002066",
+    "zh": "共济失调步态",
+    "category": "神经系统",
+    "gloss": "行走时步基增宽、步态不稳，提示小脑或感觉性共济失调。",
+    "aliasesZh": ["共济失调步态", "步态共济失调", "醉酒样步态"],
+    "aliasesEn": ["gait ataxia", "ataxic gait"]
+  },
+  {
+    "id": "HP:0001252",
+    "zh": "肌张力减退",
+    "category": "神经系统",
+    "gloss": "肌肉静息张力低于正常，肢体松软、活动阻力减小。",
+    "aliasesZh": ["肌张力减退", "肌张力低下", "肌张力低", "肌张力减低", "肌张力下降"],
+    "aliasesEn": ["hypotonia", "low muscle tone", "decreased muscle tone", "muscle hypotonia"]
+  },
+  {
+    "id": "HP:0001276",
+    "zh": "肌张力增高",
+    "category": "神经系统",
+    "gloss": "肌肉静息张力高于正常，活动阻力增加。",
+    "aliasesZh": ["肌张力增高", "肌张力高", "肌张力升高", "肌张力偏高", "肌张力增加"],
+    "aliasesEn": ["hypertonia", "increased muscle tone", "high muscle tone", "muscle hypertonia"]
+  },
+  {
+    "id": "HP:0001324",
+    "zh": "肌无力",
+    "category": "神经系统",
+    "gloss": "骨骼肌收缩力量下降，可表现为肢体无力或易疲劳。",
+    "aliasesZh": ["肌无力", "肌肉无力", "肢体无力", "四肢无力", "四肢肌肉无力", "肌肉力量下降"],
+    "aliasesEn": ["muscle weakness", "muscular weakness", "limb weakness", "motor weakness"]
+  },
+  {
+    "id": "HP:0001269",
+    "zh": "偏瘫",
+    "category": "神经系统",
+    "gloss": "一侧上下肢肌力减弱或瘫痪。",
+    "aliasesZh": ["偏瘫", "轻偏瘫", "半身不遂", "一侧肢体无力"],
+    "aliasesEn": ["hemiparesis", "one-sided weakness", "unilateral weakness"]
+  },
+  {
+    "id": "HP:0003470",
+    "zh": "瘫痪",
+    "category": "神经系统",
+    "gloss": "一个或多个肢体、肌群自主运动能力丧失。",
+    "aliasesZh": ["瘫痪", "肢体瘫痪"],
+    "aliasesEn": ["paralysis"]
+  },
+  {
+    "id": "HP:0001260",
+    "zh": "构音障碍",
+    "category": "神经系统",
+    "gloss": "因构音器官运动障碍导致说话含糊不清。",
+    "aliasesZh": ["构音障碍", "言语不清", "说话不清", "吐字不清", "口齿不清"],
+    "aliasesEn": ["dysarthria", "slurred speech", "unclear speech"]
+  },
+  {
+    "id": "HP:0002381",
+    "zh": "失语症",
+    "category": "神经系统",
+    "gloss": "后天性语言表达或理解能力受损。",
+    "aliasesZh": ["失语", "失语症"],
+    "aliasesEn": ["aphasia"]
+  },
+  {
+    "id": "HP:0003401",
+    "zh": "感觉异常",
+    "category": "神经系统",
+    "gloss": "无外界刺激时出现麻木、针刺、蚁走等异常感觉。",
+    "aliasesZh": ["感觉异常", "麻木", "发麻", "手脚发麻", "针刺感", "蚁走感"],
+    "aliasesEn": ["paresthesia", "paraesthesia", "numbness", "tingling", "pins and needles"]
+  },
+  {
+    "id": "HP:0001337",
+    "zh": "震颤",
+    "category": "神经系统",
+    "gloss": "身体某一部位出现不自主、节律性摆动。",
+    "aliasesZh": ["震颤", "发抖", "手抖", "肢体抖动", "身体抖动"],
+    "aliasesEn": ["tremor", "shaking", "tremors"]
+  },
+  {
+    "id": "HP:0000639",
+    "zh": "眼球震颤",
+    "category": "神经系统",
+    "gloss": "眼球出现不自主、节律性往复运动。",
+    "aliasesZh": ["眼球震颤", "眼震"],
+    "aliasesEn": ["nystagmus"]
+  },
+  {
+    "id": "HP:0001347",
+    "zh": "反射亢进",
+    "category": "神经系统",
+    "gloss": "腱反射反应较正常增强。",
+    "aliasesZh": ["反射亢进", "腱反射亢进", "反射增强", "腱反射活跃", "腱反射增高"],
+    "aliasesEn": ["hyperreflexia", "brisk reflexes", "increased reflexes", "hyperactive reflexes"]
+  },
+  {
+    "id": "HP:0001265",
+    "zh": "腱反射减弱",
+    "category": "神经系统",
+    "gloss": "腱反射反应较正常减弱。",
+    "aliasesZh": ["腱反射减弱", "反射减弱", "腱反射低下"],
+    "aliasesEn": ["hyporeflexia", "decreased reflexes", "reduced tendon reflexes", "diminished reflexes"]
+  },
+  {
+    "id": "HP:0001259",
+    "zh": "昏迷",
+    "category": "神经系统",
+    "gloss": "意识完全丧失，对内外刺激缺乏反应。",
+    "aliasesZh": ["昏迷", "深昏迷", "浅昏迷", "不省人事"],
+    "aliasesEn": ["coma", "comatose"]
+  },
+  {
+    "id": "HP:0004372",
+    "zh": "意识障碍",
+    "category": "神经系统",
+    "gloss": "意识清晰度或觉醒水平下降，包括嗜睡、昏睡、昏迷等。",
+    "aliasesZh": ["意识障碍", "意识下降", "意识水平下降", "意识减退", "意识不清", "神志不清"],
+    "aliasesEn": ["reduced consciousness", "decreased consciousness", "impaired consciousness", "altered mental status", "depressed consciousness", "consciousness disturbance"]
+  },
+  {
+    "id": "HP:0001289",
+    "zh": "意识模糊",
+    "category": "神经系统",
+    "gloss": "思维、定向力或对环境理解不清晰。",
+    "aliasesZh": ["意识模糊", "神志模糊", "迷糊", "定向障碍", "定向力障碍"],
+    "aliasesEn": ["confusion", "confused", "disorientation", "mental confusion"]
+  },
+  {
+    "id": "HP:0002354",
+    "zh": "记忆障碍",
+    "category": "神经系统",
+    "gloss": "记忆编码、储存或提取能力下降。",
+    "aliasesZh": ["记忆障碍", "记忆受损", "记忆力下降", "记忆力减退", "记忆减退", "健忘", "记性差"],
+    "aliasesEn": ["memory impairment", "memory loss", "poor memory", "forgetfulness", "memory problems"]
+  },
+  {
+    "id": "HP:0001249",
+    "zh": "智力障碍",
+    "category": "神经系统",
+    "gloss": "智力功能和适应行为在发育期出现显著受限。",
+    "aliasesZh": ["智力障碍", "智力低下", "智力发育迟缓", "智力落后", "精神发育迟滞"],
+    "aliasesEn": ["intellectual disability", "intellectual disabilities", "mental retardation", "intellectual impairment"]
+  },
+  {
+    "id": "HP:0001263",
+    "zh": "全面发育迟缓",
+    "category": "神经系统",
+    "gloss": "多见于 5 岁以下儿童，多个发育领域显著落后于同龄人。",
+    "aliasesZh": ["全面发育迟缓", "全面发育落后", "全面性发育迟缓"],
+    "aliasesEn": ["global developmental delay", "global developmental delays"]
+  },
+  {
+    "id": "HP:0012758",
+    "zh": "神经发育延迟",
+    "category": "神经系统",
+    "gloss": "运动、语言、认知或社交等神经发育里程碑延迟。",
+    "aliasesZh": ["神经发育延迟", "神经发育迟缓", "发育迟缓", "发育落后", "生长发育迟缓"],
+    "aliasesEn": ["neurodevelopmental delay", "developmental delay", "developmental delays", "developmental retardation"]
+  },
+  {
+    "id": "HP:0000750",
+    "zh": "语言发育迟缓",
+    "category": "神经系统",
+    "gloss": "口语表达或语言理解能力明显落后于同龄儿童。",
+    "aliasesZh": ["语言发育迟缓", "语言发育落后", "语言落后", "言语发育迟缓", "说话晚"],
+    "aliasesEn": ["delayed speech and language development", "speech delay", "language delay", "delayed speech", "speech and language delay"]
+  },
+  {
+    "id": "HP:0001270",
+    "zh": "运动发育迟缓",
+    "category": "神经系统",
+    "gloss": "粗大运动或精细运动里程碑明显落后于同龄儿童。",
+    "aliasesZh": ["运动发育迟缓", "运动发育落后", "运动落后"],
+    "aliasesEn": ["motor delay", "motor developmental delay", "delayed motor development"]
+  },
+  {
+    "id": "HP:0031179",
+    "zh": "颈强直",
+    "category": "神经系统",
+    "gloss": "被动屈颈时阻力增高，常见于脑膜刺激征。",
+    "aliasesZh": ["颈强直", "颈部僵硬", "颈项强直", "颈抵抗", "颈项强直阳性"],
+    "aliasesEn": ["nuchal rigidity", "neck stiffness", "meningismus"]
+  },
+  {
+    "id": "HP:0000739",
+    "zh": "焦虑",
+    "category": "精神心理",
+    "gloss": "强烈的紧张、担忧或恐惧感。",
+    "aliasesZh": ["焦虑", "焦虑情绪", "紧张不安"],
+    "aliasesEn": ["anxiety", "anxiousness", "anxious"]
+  },
+  {
+    "id": "HP:0000716",
+    "zh": "抑郁",
+    "category": "精神心理",
+    "gloss": "持续情绪低落、悲观或兴趣减退。",
+    "aliasesZh": ["抑郁", "抑郁情绪", "情绪低落", "心境低落"],
+    "aliasesEn": ["depression", "depressed mood", "low mood", "depressive symptoms"]
+  },
+  {
+    "id": "HP:0100785",
+    "zh": "失眠",
+    "category": "精神心理",
+    "gloss": "持续存在入睡困难或睡眠维持困难。",
+    "aliasesZh": ["失眠", "入睡困难", "睡不着", "睡眠差"],
+    "aliasesEn": ["insomnia", "trouble sleeping", "difficulty sleeping", "sleeplessness"]
+  },
+  {
+    "id": "HP:0100786",
+    "zh": "嗜睡",
+    "category": "精神心理",
+    "gloss": "夜间或日间睡眠时间异常增多。",
+    "aliasesZh": ["嗜睡", "过度睡眠", "多睡", "睡眠增多"],
+    "aliasesEn": ["hypersomnia", "excessive sleepiness", "excessive sleep"]
+  },
+  {
+    "id": "HP:0001262",
+    "zh": "日间嗜睡",
+    "category": "精神心理",
+    "gloss": "白天出现异常强烈的睡意。",
+    "aliasesZh": ["日间嗜睡", "白天嗜睡", "日间过度思睡", "日间睡眠增多"],
+    "aliasesEn": ["excessive daytime sleepiness", "excessive daytime somnolence", "daytime sleepiness", "daytime somnolence"]
+  },
+  {
+    "id": "HP:0000988",
+    "zh": "皮疹",
+    "category": "皮肤黏膜",
+    "gloss": "皮肤出现颜色、形态或质地异常的局限性皮损。",
+    "aliasesZh": ["皮疹", "出疹", "起疹子", "疹子"],
+    "aliasesEn": ["rash", "skin rash", "exanthem", "eruption"]
+  },
+  {
+    "id": "HP:0040186",
+    "zh": "斑丘疹",
+    "category": "皮肤黏膜",
+    "gloss": "同时存在斑疹和丘疹的皮肤发疹。",
+    "aliasesZh": ["斑丘疹", "斑丘疹样皮疹", "斑丘疹性皮疹"],
+    "aliasesEn": ["maculopapular rash", "maculopapular exanthema", "maculopapular eruption"]
+  },
+  {
+    "id": "HP:0025300",
+    "zh": "蝶形红斑",
+    "category": "皮肤黏膜",
+    "gloss": "双侧面颊及鼻梁呈蝴蝶形分布的红斑，常见于系统性红斑狼疮。",
+    "aliasesZh": ["蝶形红斑", "颧部皮疹", "蝴蝶斑", "蝶形皮疹"],
+    "aliasesEn": ["malar rash", "butterfly rash", "malar erythema"]
+  },
+  {
+    "id": "HP:0001025",
+    "zh": "荨麻疹",
+    "category": "皮肤黏膜",
+    "gloss": "真皮水肿引起的瘙痒性风团，常为一过性。",
+    "aliasesZh": ["荨麻疹", "风团", "风疹块"],
+    "aliasesEn": ["urticaria", "hives", "wheals"]
+  },
+  {
+    "id": "HP:0000989",
+    "zh": "瘙痒",
+    "category": "皮肤黏膜",
+    "gloss": "引起搔抓欲望的皮肤不适感。",
+    "aliasesZh": ["瘙痒", "皮肤瘙痒", "发痒", "皮肤发痒"],
+    "aliasesEn": ["pruritus", "itching", "itchiness", "itchy skin"]
+  },
+  {
+    "id": "HP:0000967",
+    "zh": "瘀点",
+    "category": "皮肤黏膜",
+    "gloss": "皮肤或黏膜针尖大小的出血点，压之不褪色。",
+    "aliasesZh": ["瘀点", "出血点", "皮肤出血点"],
+    "aliasesEn": ["petechiae", "petechial rash"]
+  },
+  {
+    "id": "HP:0000979",
+    "zh": "紫癜",
+    "category": "皮肤黏膜",
+    "gloss": "红细胞外渗导致的皮肤或黏膜紫红色斑片，压之不褪色。",
+    "aliasesZh": ["紫癜", "皮肤紫癜"],
+    "aliasesEn": ["purpura"]
+  },
+  {
+    "id": "HP:0000155",
+    "zh": "口腔溃疡",
+    "category": "皮肤黏膜",
+    "gloss": "口腔黏膜上皮缺损形成的疼痛性溃疡。",
+    "aliasesZh": ["口腔溃疡", "口疮", "口腔黏膜溃疡", "嘴里溃疡"],
+    "aliasesEn": ["oral ulcer", "oral ulcers", "mouth ulcer", "mouth ulcers", "canker sore", "canker sores"]
+  },
+  {
+    "id": "HP:0001596",
+    "zh": "脱发",
+    "category": "皮肤黏膜",
+    "gloss": "毛发异常脱落或缺失。",
+    "aliasesZh": ["脱发", "掉发", "头发脱落", "脱头发"],
+    "aliasesEn": ["alopecia", "hair loss", "loss of hair"]
+  },
+  {
+    "id": "HP:0000964",
+    "zh": "湿疹",
+    "category": "皮肤黏膜",
+    "gloss": "以皮肤干燥、瘙痒、红斑和渗出为特征的炎症性皮肤病。",
+    "aliasesZh": ["湿疹", "湿疹样皮炎"],
+    "aliasesEn": ["eczema", "eczematous dermatitis"]
+  },
+  {
+    "id": "HP:0000992",
+    "zh": "光敏感",
+    "category": "皮肤黏膜",
+    "gloss": "皮肤对日光异常敏感，暴露后易出现皮疹。",
+    "aliasesZh": ["光敏感", "光过敏", "光敏性皮疹", "皮肤光敏感"],
+    "aliasesEn": ["photosensitivity", "cutaneous photosensitivity", "photosensitive rash"]
+  },
+  {
+    "id": "HP:0002829",
+    "zh": "关节痛",
+    "category": "肌肉骨骼",
+    "gloss": "一个或多个关节的疼痛。",
+    "aliasesZh": ["关节痛", "关节疼痛", "关节酸痛"],
+    "aliasesEn": ["arthralgia", "arthralgias", "joint pain", "joint pains", "sore joints"]
+  },
+  {
+    "id": "HP:0001369",
+    "zh": "关节炎",
+    "category": "肌肉骨骼",
+    "gloss": "一个或多个关节的炎症，常伴肿胀、疼痛或活动受限。",
+    "aliasesZh": ["关节炎", "关节炎症"],
+    "aliasesEn": ["arthritis", "joint inflammation", "inflamed joints"]
+  },
+  {
+    "id": "HP:0001386",
+    "zh": "关节肿胀",
+    "category": "肌肉骨骼",
+    "gloss": "关节周围组织肿胀，可伴积液或压痛。",
+    "aliasesZh": ["关节肿胀", "关节肿", "关节肿大"],
+    "aliasesEn": ["joint swelling", "swollen joint", "swollen joints", "joint enlargement"]
+  },
+  {
+    "id": "HP:0001387",
+    "zh": "关节僵硬",
+    "category": "肌肉骨骼",
+    "gloss": "关节活动时发紧、阻力增加，常于晨起明显。",
+    "aliasesZh": ["关节僵硬", "晨僵", "关节发僵", "早晨关节僵硬"],
+    "aliasesEn": ["joint stiffness", "stiff joints", "morning stiffness", "stiffness of joints"]
+  },
+  {
+    "id": "HP:0003326",
+    "zh": "肌痛",
+    "category": "肌肉骨骼",
+    "gloss": "肌肉疼痛或酸痛。",
+    "aliasesZh": ["肌痛", "肌肉疼痛", "肌肉酸痛", "肌肉痛", "浑身肌肉酸痛"],
+    "aliasesEn": ["myalgia", "myalgias", "muscle pain", "muscle aches", "muscle ache"]
+  },
+  {
+    "id": "HP:0003202",
+    "zh": "肌肉萎缩",
+    "category": "肌肉骨骼",
+    "gloss": "骨骼肌体积缩小、肌力下降。",
+    "aliasesZh": ["肌肉萎缩", "肌萎缩", "骨骼肌萎缩"],
+    "aliasesEn": ["muscle atrophy", "muscular atrophy", "skeletal muscle atrophy", "amyotrophy"]
+  },
+  {
+    "id": "HP:0003418",
+    "zh": "背痛",
+    "category": "肌肉骨骼",
+    "gloss": "背部出现疼痛或不适。",
+    "aliasesZh": ["背痛", "背部疼痛", "后背痛"],
+    "aliasesEn": ["back pain", "backache", "back discomfort"]
+  },
+  {
+    "id": "HP:0003074",
+    "zh": "高血糖",
+    "category": "内分泌代谢",
+    "gloss": "血糖水平高于正常范围。",
+    "aliasesZh": ["高血糖", "血糖高", "血糖升高", "血糖偏高", "血糖增高"],
+    "aliasesEn": ["hyperglycemia", "hyperglycaemia", "high blood sugar", "elevated blood sugar", "high blood glucose", "elevated blood glucose"]
+  },
+  {
+    "id": "HP:0001943",
+    "zh": "低血糖",
+    "category": "内分泌代谢",
+    "gloss": "血糖水平低于正常范围。",
+    "aliasesZh": ["低血糖", "血糖低", "血糖偏低", "血糖降低", "血糖下降"],
+    "aliasesEn": ["hypoglycemia", "hypoglycaemia", "low blood sugar", "low blood glucose"]
+  },
+  {
+    "id": "HP:0000853",
+    "zh": "甲状腺肿",
+    "category": "内分泌代谢",
+    "gloss": "甲状腺体积增大，可表现为颈前部肿大。",
+    "aliasesZh": ["甲状腺肿", "甲状腺肿大", "甲状腺增大"],
+    "aliasesEn": ["goiter", "goitre", "enlarged thyroid", "thyroid enlargement", "thyromegaly"]
+  },
+  {
+    "id": "HP:0000520",
+    "zh": "眼球突出",
+    "category": "内分泌代谢",
+    "gloss": "眼球向前移位、突出于眼眶之外。",
+    "aliasesZh": ["眼球突出", "突眼", "眼突", "眼球前突"],
+    "aliasesEn": ["proptosis", "exophthalmos", "exophthalmus", "bulging eyes"]
+  },
+  {
+    "id": "HP:0001513",
+    "zh": "肥胖",
+    "category": "内分泌代谢",
+    "gloss": "体脂过度蓄积并对健康产生不利影响。",
+    "aliasesZh": ["肥胖", "肥胖症"],
+    "aliasesEn": ["obesity", "obese", "adiposity"]
+  },
+  {
+    "id": "HP:0001959",
+    "zh": "烦渴",
+    "category": "内分泌代谢",
+    "gloss": "持续、异常强烈的口渴感和饮水需求。",
+    "aliasesZh": ["烦渴", "多饮", "口渴明显", "异常口渴", "口渴多饮"],
+    "aliasesEn": ["polydipsia", "excessive thirst", "increased thirst"]
+  },
+  {
+    "id": "HP:0002591",
+    "zh": "多食",
+    "category": "内分泌代谢",
+    "gloss": "持续、异常强烈的进食需求。",
+    "aliasesZh": ["多食", "食量大增", "易饥", "食量增加"],
+    "aliasesEn": ["polyphagia", "excessive hunger", "hyperphagia", "excessive eating"]
+  },
+  {
+    "id": "HP:0007663",
+    "zh": "视力下降",
+    "category": "五官",
+    "gloss": "中心视力清晰度下降，可影响阅读和辨认细节。",
+    "aliasesZh": ["视力下降", "视力减退", "视力差", "视物模糊"],
+    "aliasesEn": ["reduced visual acuity", "decreased visual acuity", "poor visual acuity", "blurred vision", "blurry vision"]
+  },
+  {
+    "id": "HP:0000651",
+    "zh": "复视",
+    "category": "五官",
+    "gloss": "看同一物体时出现两个影像。",
+    "aliasesZh": ["复视", "视物重影", "看东西重影", "双影"],
+    "aliasesEn": ["diplopia", "double vision"]
+  },
+  {
+    "id": "HP:0000421",
+    "zh": "鼻出血",
+    "category": "五官",
+    "gloss": "鼻腔血管破裂导致血液经鼻流出。",
+    "aliasesZh": ["鼻出血", "鼻衄", "流鼻血", "鼻子出血"],
+    "aliasesEn": ["epistaxis", "nosebleed", "nose bleed", "nasal bleeding"]
+  },
+  {
+    "id": "HP:0000360",
+    "zh": "耳鸣",
+    "category": "五官",
+    "gloss": "无外界声源时自觉耳内或头部有声音。",
+    "aliasesZh": ["耳鸣", "耳朵响", "耳内鸣响"],
+    "aliasesEn": ["tinnitus", "ringing in ears", "ringing in the ears"]
+  },
+  {
+    "id": "HP:0000365",
+    "zh": "听力下降",
+    "category": "五官",
+    "gloss": "听觉敏感度或言语识别能力下降。",
+    "aliasesZh": ["听力下降", "听力受损", "听力减退", "听力差", "听力障碍", "耳背"],
+    "aliasesEn": ["hearing impairment", "hearing loss", "hearing difficulty", "hard of hearing", "hearing decrease"]
+  },
+  {
+    "id": "HP:0001742",
+    "zh": "鼻塞",
+    "category": "五官",
+    "gloss": "鼻腔通气受阻、堵塞感。",
+    "aliasesZh": ["鼻塞", "鼻子不通气", "鼻不通气"],
+    "aliasesEn": ["nasal congestion", "stuffy nose", "blocked nose", "nasal obstruction"]
+  },
+  {
+    "id": "HP:0031417",
+    "zh": "流涕",
+    "category": "五官",
+    "gloss": "鼻腔分泌物经前鼻孔流出。",
+    "aliasesZh": ["流涕", "流鼻涕", "鼻溢液", "鼻涕多"],
+    "aliasesEn": ["rhinorrhea", "rhinorrhoea", "runny nose", "nasal discharge"]
+  },
+  {
+    "id": "HP:0033050",
+    "zh": "咽痛",
+    "category": "五官",
+    "gloss": "咽部疼痛或不适，常伴吞咽痛。",
+    "aliasesZh": ["咽痛", "喉咙痛", "嗓子痛", "咽喉痛", "嗓子疼"],
+    "aliasesEn": ["pharyngalgia", "sore throat", "throat pain"]
+  },
+  {
+    "id": "HP:0030953",
+    "zh": "结膜充血",
+    "category": "五官",
+    "gloss": "眼表结膜血管扩张，表现为眼白发红。",
+    "aliasesZh": ["结膜充血", "眼睛红", "眼红", "红眼"],
+    "aliasesEn": ["conjunctival hyperemia", "red eye", "conjunctival injection", "injected conjunctiva"]
+  },
+  {
+    "id": "HP:0004322",
+    "zh": "身材矮小",
+    "category": "生长发育",
+    "gloss": "身高低于同年龄、同性别正常人群参考范围。",
+    "aliasesZh": ["身材矮小", "矮小", "矮小症", "个子矮", "身高矮", "身材矮"],
+    "aliasesEn": ["short stature", "short height", "short in height"]
+  },
+  {
+    "id": "HP:0000252",
+    "zh": "小头畸形",
+    "category": "生长发育",
+    "gloss": "头围低于同年龄、同性别正常参考范围。",
+    "aliasesZh": ["小头畸形", "头围小", "头小", "头围偏小"],
+    "aliasesEn": ["microcephaly", "microcephalia", "small head", "small head circumference"]
+  },
+  {
+    "id": "HP:0001508",
+    "zh": "生长迟缓",
+    "category": "生长发育",
+    "gloss": "婴幼儿体重或身高增长明显落后于正常，常与喂养不足或慢性疾病有关。",
+    "aliasesZh": ["生长迟缓", "体重不增", "体重增长缓慢", "生长落后", "发育迟滞"],
+    "aliasesEn": ["failure to thrive", "growth failure", "poor growth", "growth faltering"]
+  }
+]
